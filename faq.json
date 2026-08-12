@@ -1,0 +1,42 @@
+[
+    {
+        "question": "What is Artificial Intelligence?",
+        "answer": "Artificial Intelligence is the simulation of human intelligence by machines."
+    },
+    {
+        "question": "What is Machine Learning?",
+        "answer": "Machine Learning is a branch of AI that enables computers to learn from data."
+    },
+    {
+        "question": "What is Deep Learning?",
+        "answer": "Deep Learning is a subset of Machine Learning that uses neural networks."
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a high-level programming language widely used for AI, Data Science and Web Development."
+    },
+    {
+        "question": "What is NLP?",
+        "answer": "Natural Language Processing enables computers to understand and process human language."
+    },
+    {
+        "question": "Who developed Python?",
+        "answer": "Python was developed by Guido van Rossum."
+    },
+    {
+        "question": "What is Data Science?",
+        "answer": "Data Science combines statistics, programming and AI to extract insights from data."
+    },
+    {
+        "question": "What is OpenCV?",
+        "answer": "OpenCV is an open-source computer vision library."
+    },
+    {
+        "question": "What is TensorFlow?",
+        "answer": "TensorFlow is an open-source machine learning framework developed by Google."
+    },
+    {
+        "question": "What is ChatGPT?",
+        "answer": "ChatGPT is an AI conversational assistant developed by OpenAI."
+    }
+]
